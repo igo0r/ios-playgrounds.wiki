@@ -15,3 +15,16 @@ Add blur effect:
     let blurView = UIVisualEffectView(effect: blurEffect)
     blurView.frame = imageView.bounds
     imageView.addSubview(blurView)
+
+# Constraints 
+Add UIView and constraints for it:
+
+    let timeLineView = UIView(frame: tableView.bounds)
+    timeLineView.bounds.size.width = 10
+    timeLineView.translatesAutoresizingMaskIntoConstraints = false
+
+    backgroundView.addSubview(timeLineView)    
+    
+    let margins = tableView.layoutMarginsGuide
+    timeLineView.leadingAnchor.constraint(equalTo: margins.leadingAnchor, constant: 10).isActive = true
+    timeLineView.widthAnchor.constraint(equalToConstant: 3).isActive = true
