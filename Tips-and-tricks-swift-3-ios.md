@@ -1,6 +1,6 @@
 # ViewCOontroller
 
-Forse landscape mode 
+Force landscape mode 
 
     func viewDidLoad() {
         let value = UIInterfaceOrientation.LandscapeLeft.rawValue
