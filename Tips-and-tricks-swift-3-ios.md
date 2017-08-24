@@ -1,4 +1,4 @@
-# ViewCOontroller
+# ViewController
 
 Force landscape mode 
 
