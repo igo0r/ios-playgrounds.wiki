@@ -1,3 +1,15 @@
+# ViewCOontroller
+
+Forse landscape mode 
+    func viewDidLoad() {
+        let value = UIInterfaceOrientation.LandscapeLeft.rawValue
+        UIDevice.currentDevice().setValue(value, forKey: "orientation")
+    }
+
+    override func shouldAutorotate() -> Bool {
+        return true
+    }
+
 # TableView
 
 Cells separator without left padding:
