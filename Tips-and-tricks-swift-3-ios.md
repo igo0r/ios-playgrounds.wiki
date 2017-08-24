@@ -11,6 +11,16 @@ Force landscape mode
         return true
     }
 
+Orientation changing method:
+
+    override func viewWillTransition(to size: CGSize, with coordinator: UIViewControllerTransitionCoordinator) {
+        if UIDevice.current.orientation.isLandscape {
+            print("Landscape")
+        } else {
+            print("Portrait")
+        }
+    }
+
 # TableView
 
 Cells separator without left padding:
