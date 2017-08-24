@@ -1,6 +1,7 @@
 # ViewCOontroller
 
 Forse landscape mode 
+
     func viewDidLoad() {
         let value = UIInterfaceOrientation.LandscapeLeft.rawValue
         UIDevice.currentDevice().setValue(value, forKey: "orientation")
