@@ -26,6 +26,7 @@ Orientation changing method:
 Cells separator without left padding:
 
 `cell.separatorInset = .zero`
+`cell.layoutMargins = .zero`
 
 Not scrollable table background image:
 
