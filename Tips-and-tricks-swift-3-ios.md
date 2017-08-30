@@ -52,3 +52,22 @@ Add UIView and constraints for it:
     let margins = tableView.layoutMarginsGuide
     timeLineView.leadingAnchor.constraint(equalTo: margins.leadingAnchor, constant: 10).isActive = true
     timeLineView.widthAnchor.constraint(equalToConstant: 3).isActive = true
+
+# Autorotation and supported orientaion
+`ViewController`:
+
+    override var shouldAutorotate: Bool {
+        return false
+    }
+    override var supportedInterfaceOrientations: UIInterfaceOrientationMask {
+        return .portrait
+    }
+
+`NavigationController`:
+
+    override open var supportedInterfaceOrientations: UIInterfaceOrientationMask {
+        return visibleViewController?.supportedInterfaceOrientations ?? super.supportedInterfaceOrientations
+    }
+    override open var shouldAutorotate: Bool {
+        return visibleViewController?.shouldAutorotate ?? super.shouldAutorotate
+    }
