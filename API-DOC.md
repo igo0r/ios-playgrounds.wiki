@@ -67,3 +67,22 @@ Parameters:
 * `team_name` - team name
 * `driver_name` - current driver name
 * `lap_time` - lap time in seconds
+
+# Grid best laps
+Get best lap time of each team
+
+URL:
+
+`/get-grid-best-laps`
+
+Format:
+
+`JSON`
+
+Parameters:
+
+* `identifier` - unique id
+* `team_name` - team name
+* `driver_name` - driver name who set the time
+* `lap_time` - lap time in seconds
+* `race_time` - when the best time was set
