@@ -23,6 +23,10 @@ Orientation changing method:
 
 # TableView
 
+Turn off bounces when scrolling:
+
+`tableView.bounces = false`
+
 Cells separator without left padding:
 
 `cell.separatorInset = .zero`
